@@ -1,1 +1,1 @@
-`<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg onload="alert(1)" xmlns="http://www.w3.org/2000/svg"> <polygon id="triangle" points="0,0 0,50 50,0" fill="#009900" stroke="#004400"/> </svg>`![](https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/Fox/glTF/Texture.png)
+\![](https://raw.githubusercontent.com/igncarmona/Stopwatch-ChromeExtensions/c41884798a0ebba7bdff6743df7d017564800ccc/1.svg)
