@@ -1,1 +1,1 @@
-\![](https://raw.githubusercontent.com/igncarmona/Stopwatch-ChromeExtensions/c41884798a0ebba7bdff6743df7d017564800ccc/1.svg)
+![](https://raw.githubusercontent.com/igncarmona/Stopwatch-ChromeExtensions/c41884798a0ebba7bdff6743df7d017564800ccc/1.svg)
